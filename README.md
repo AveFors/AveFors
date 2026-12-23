@@ -74,6 +74,7 @@ Task management application with CRUD operations, authentication and access cont
 ### 🏅 Yandex Education
 - Python Developer Course
 - 2025–2026 | Completed
+- [View certificate](./yandex-python-certificate.pdf)
 
 ### 📚 Pytex
 - Python Backend Development Course
