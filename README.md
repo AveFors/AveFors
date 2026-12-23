@@ -39,7 +39,7 @@ Python Backend internship.
 
 ## Featured Projects
 
-### [HotelBooking](https://github.com/AveFors/HotelBooking)
+### [HotelBooking](https://github.com/AveFors/HotelBooking) ![Status](https://img.shields.io/badge/status-in_development-yellow)
 
 REST API for a hotel booking service.
 
@@ -49,8 +49,6 @@ REST API for a hotel booking service.
 - Caching and background tasks
 
 **Tech stack:** FastAPI, PostgreSQL, SQLAlchemy, Alembic, Redis, Celery.
-
-🚧 In development
 
 ### [StudyFlow](https://github.com/AveFors/StudyFlow)
 
@@ -67,21 +65,23 @@ Task management application with CRUD operations, authentication and access cont
 
 ## Education
 
-### 🎓 Moscow Aviation Institute (MAI)
+### Moscow Aviation Institute (MAI)
 - BSc in Applied Mathematics and Computer Science
 - 2024–2028 | 3rd year student
 
-### 🏅 Yandex Education
+### Yandex Education
 - Python Developer Course
 - 2025–2026 | Completed
 - [View certificate](./yandex-python-certificate.pdf)
 
-### 📚 Pytex
+### Pytex
 - Python Backend Development Course
 - In progress
 
 ## Contacts
 
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Kharouu)
+## Contacts
 
-[![Email](https://img.shields.io/badge/Email-555555?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:haritonovmaksimka2007@mail.ru)
+- Telegram: [@Kharouu](https://t.me/Kharouu)
+- Email: [haritonovmaksimka2007@mail.ru](mailto:haritonovmaksimka2007@mail.ru)
+
