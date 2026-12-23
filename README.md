@@ -36,3 +36,51 @@ Python Backend internship.
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Pytest](https://img.shields.io/badge/Pytest-3776AB?style=for-the-badge&logo=pytest&logoColor=white)
+
+## Featured Projects
+
+### [HotelBooking](https://github.com/AveFors/HotelBooking)
+
+REST API for a hotel booking service.
+
+- Layered architecture (Router, Service, Repository)
+- Asynchronous database operations
+- JWT authentication
+- Caching and background tasks
+
+**Tech stack:** FastAPI, PostgreSQL, SQLAlchemy, Alembic, Redis, Celery.
+
+🚧 In development
+
+### [StudyFlow](https://github.com/AveFors/StudyFlow)
+
+Web application for managing study projects, topics and tasks.
+
+**Tech stack:** Django, Django ORM, SQLite.
+
+### [MiniTasker](https://github.com/AveFors/MiniTasker)
+
+Task management application with CRUD operations, authentication and access control.
+
+**Tech stack:** Django, Django ORM.
+
+
+## Education
+
+### 🎓 Moscow Aviation Institute (MAI)
+- BSc in Applied Mathematics and Computer Science
+- 2024–2028 | 3rd year student
+
+### 🏅 Yandex Education
+- Python Developer Course
+- 2025–2026 | Completed
+
+### 📚 Pytex
+- Python Backend Development Course
+- In progress
+
+## Contacts
+
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Kharouu)
+
+[![Email](https://img.shields.io/badge/Email-555555?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:haritonovmaksimka2007@mail.ru)
